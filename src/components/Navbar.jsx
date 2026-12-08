@@ -51,7 +51,7 @@ export default function Navbar() {
         <div className="container nav__inner">
           <a href="#top" className="nav__brand">
             <span className="nav__dot" aria-hidden="true" />
-            <span>Li-Fi Exhibition</span>
+            <span>Li-Fi · Light Fidelity</span>
           </a>
 
           <nav className="nav__links" aria-label="Exhibition sections">
